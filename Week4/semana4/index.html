@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Pokédex App</title>
+</head>
+<body>
+
+  <h1>Pokédex App</h1>
+  <p>Agrega pokemons a tu lista y sincroniza con la API.</p>
+
+  <!-- campo para el nombre del pokemon -->
+  <label>Nombre: <input type="text" id="inputNombre" placeholder="ej: pikachu" /></label>
+  <br><br>
+
+  <!-- campo para el precio del pokemon -->
+  <label>Precio: <input type="number" id="inputPrecio" placeholder="ej: 500" /></label>
+  <br><br>
+
+  <!-- boton para agregar el pokemon a la lista local -->
+  <button id="btnAgregar">Agregar Pokemon</button>
+
+  <!-- boton para sincronizar con la API (GET) -->
+  <button id="btnSincronizar">Sincronizar con API</button>
+
+  <!-- mensaje de exito o error que aparece en pantalla -->
+  <p id="mensaje"></p>
+
+  <!-- lista donde se muestran los pokemons -->
+  <ul id="listaPokemon"></ul>
+
+  <!-- enlaza el archivo de javascript -->
+  <script src="app.js"></script>
+
+</body>
+</html>
